@@ -1,0 +1,51 @@
+:root{
+  --max:1100px;
+  --accent:#0a84ff;
+  --muted:#777;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;color:#222;line-height:1.5}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 40px;border-bottom:1px solid #eee}
+.logo{height:42px}
+.nav-right{display:flex;gap:18px;align-items:center}
+.nav-right a{color:#333;text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff;padding:8px 14px;border-radius:20px;border:none}
+
+.hero{max-width:var(--max);margin:36px auto;display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:start;padding:0 20px}
+.hero-image{width:100%;max-width:420px;border-radius:20px}
+.hero-left{padding-top:20px}
+.kicker{margin:18px 0 6px;font-weight:700}
+.sub{color:var(--muted);margin:0 0 12px}
+.terms{font-size:12px;color:#666}
+
+.hero-right{background:transparent;padding:8px}
+.hero-right h2{margin:6px 0 6px}
+.lead{color:#666;margin-bottom:18px}
+
+.upload-card{background:#fff;border-radius:16px;padding:28px;text-align:center;box-shadow:0 8px 30px rgba(10,20,40,0.08)}
+.upload-icon{font-size:36px;margin-bottom:10px}
+.upload-btn{background:var(--accent);color:#fff;padding:10px 22px;border-radius:40px;border:none;font-weight:600}
+.upload-hint{font-size:13px;color:var(--accent);margin:10px 0}
+.supported{font-size:12px;color:var(--muted)}
+.quick-tips{font-size:12px;color:#999;margin-top:10px}
+
+.features{padding:40px 20px;background:#fafafa}
+.center{text-align:center}
+.feature-grid{max-width:var(--max);margin:24px auto;display:grid;grid-template-columns:360px 1fr;gap:30px;align-items:center}
+.media-square{background:#666;border-radius:18px;padding:20px;width:260px;height:260px;display:flex;align-items:center;justify-content:center}
+.media-square img{max-width:100%;max-height:100%;object-fit:cover;border-radius:8px}
+.feature-list h4{margin-bottom:6px}
+
+.simplified{max-width:var(--max);margin:40px auto;padding:24px}
+.two-col{display:flex;gap:24px;align-items:center}
+.two-col .illustration img{width:320px;border-radius:18px}
+
+.footer{border-top:1px solid #eee;margin-top:40px;padding:28px}
+.footer-grid{max-width:var(--max);margin:0 auto;display:flex;justify-content:space-between}
+
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;}
+  .feature-grid{grid-template-columns:1fr}
+  .two-col{flex-direction:column}
+  .media-square{width:100%;height:220px}
+}
